@@ -1,0 +1,7 @@
+package com.interlink.model;
+
+public enum NamibiaRegion {
+    ERONGO, HARDAP, KARAS, KAVANGO_EAST, KAVANGO_WEST,
+    KHOMAS, KUNENE, OHANGWENA, OMAHEKE, OMUSATI,
+    OSHANA, OSHIKOTO, OTJOZONDJUPA, ZAMBEZI
+}
